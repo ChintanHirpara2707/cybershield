@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-cyber-950: #0a0e17;
+  --color-cyber-900: #0f1629;
+  --color-cyber-800: #1a2332;
+  --color-cyber-700: #243044;
+  --color-cyber-500: #3b82f6;
+  --color-cyber-400: #60a5fa;
+  --color-cyber-accent: #22d3ee;
+}
+
+body {
+  @apply bg-cyber-950 text-slate-100 antialiased;
+}
